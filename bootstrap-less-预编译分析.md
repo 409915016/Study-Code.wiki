@@ -16,4 +16,5 @@ variables.less
 @brand-success:         #5cb85c;
 @brand-info:            #5bc0de;
 @brand-warning:         #f0ad4e;
-@brand-danger:          #d9534f;`
+@brand-danger:          #d9534f;
+`
